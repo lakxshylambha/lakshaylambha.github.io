@@ -1,0 +1,96 @@
+/* Video library */
+#content .filmShelves{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:0 0 24px;margin-bottom:24px}
+#content .filmShelves button{gap:5px;padding:16px 0 12px}
+#content .filmShelves strong{margin-top:8px;font-size:clamp(13px,1.35vw,19px);font-weight:550;letter-spacing:-.035em;line-height:1.12}
+#content :is(.filmShelves,.take9,.reach9) small{font:400 13px/1.25 Helvetica,Arial,sans-serif;letter-spacing:0;text-transform:none;margin:0;opacity:.75}
+#content video.widescreen9{width:min(35vw,56dvh,460px);aspect-ratio:16/9}
+#content .cinema video{object-fit:contain}
+#content .cinema h2{font-size:clamp(28px,3.2vw,52px)}
+#content .cinema .heading{min-width:0}
+#content .filmShelves .folder{margin:0}
+@media(max-width:800px),(max-aspect-ratio:1/1){
+ #content video.widescreen9{width:min(100%,480px)}
+ #content .filmShelves{gap:4px;margin-bottom:16px;padding:0 0 12px}
+ #content .filmShelves button{justify-content:start;min-width:0}
+ #content .filmShelves .folder{width:min(19vw,95px);height:min(15vw,75px)}
+ #content .filmShelves strong{font-size:13px}
+ #content .filmShelves small{font-size:11px}
+}
+@media(min-width:801px) and (min-aspect-ratio:1/1){
+ #content:has(.filmShelves){padding-top:clamp(20px,3.5vh,40px)}
+ #content:has(.filmShelves) h2{margin:.13em 0 .3em}
+ #content:has(.filmShelves) p.intro{display:none}
+ #content .filmShelves{padding:0 0 12px;margin-bottom:16px}
+
+
+}
+
+/* A fixed row keeps all projects discoverable as the monitor changes. */
+#process{row-gap:clamp(14px,3.5svh,44px)}
+
+
+
+
+
+
+
+
+
+#process #brandCopy h2{font-size:clamp(36px,min(5.35vw,8.15svh),100px);line-height:1.08;margin:1.5svh 0;text-wrap:nowrap}
+#process #brandCopy p{font-size:clamp(15px,min(1.56vw,2.55svh),28px);margin:0}
+#process #stepList{margin-top:2svh}
+#process #stepList button{height:clamp(34px,5.9svh,68px)}
+#process .brandNav{padding-top:2svh}
+#process #stepView{width:min(100%,66svh)}
+@media(max-width:1050px),(max-aspect-ratio:1/1),(max-height:590px){
+
+
+
+
+
+}
+@media(max-width:800px),(max-aspect-ratio:1/1){
+ #process{gap:1.6svh}
+ #process #brandCopy h2{font-size:min(8.2vw,4.3svh);margin:0 0 6px}
+ #process #brandCopy p{font-size:clamp(13px,1.75svh,18px);min-height:2.72em}
+ #process #stepView{width:min(100%,39svh)}
+ #process #stepList{margin-top:1svh}
+ #process #stepList button{height:4.6svh}
+ #process .brandNav{padding-top:1svh}
+}
+@media(max-width:800px) and (max-height:716px){
+ #process{gap:1.2svh}
+ #process #stepView{width:min(100%,35svh)}
+
+ #process #brandCopy p{font-size:12px}
+}
+@media(max-height:600px) and (min-aspect-ratio:1.1){
+ #process{row-gap:1.4svh}
+
+
+ #process #brandCopy h2{font-size:6svh}
+ #process #stepView{width:min(100%,58svh)}
+ #process #stepList button{height:7svh}
+ #process #brandCopy p{font-size:12px}
+}
+
+/* Project selectors share one optical baseline and one moving glass layer. */
+#process .projectRail{--icon:min(4.1vw,6.35svh,68px);position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-column:1/-1;gap:4px;align-self:center;justify-self:center;width:min(100%,1120px);padding:5px;background:rgba(var(--fg),.04);border:1px solid var(--line);border-radius:26px;box-shadow:inset 0 1px 2px #ffffff25}
+#process .projectRail .fluidPill{top:5px;height:calc(100% - 10px);border-radius:20px}
+#process .projectRail button{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;padding:8px 0;gap:7px;color:var(--ink);background:none;border-radius:20px}
+#process .projectRail img{display:block;flex:none;width:var(--icon);height:var(--icon);object-fit:contain;pointer-events:none;filter:drop-shadow(0 2px 3px #0003)}
+#process .projectRail button b{display:block;font-size:clamp(12px,1vw,15px);letter-spacing:-.02em;line-height:1.2;font-weight:500;white-space:nowrap;opacity:.78}
+#process .projectRail button:is(:hover,:focus-visible,[aria-pressed=true]) b{opacity:1}
+#process .projectRail button:hover{background:rgba(var(--fg),.045)}
+#process{row-gap:min(2.7svh,28px)}
+@media(max-width:920px),(max-aspect-ratio:1/1),(max-height:620px){
+ #process .projectRail{--icon:min(9.15vw,5svh,46px);gap:0;padding:3px;border-radius:17px;width:min(100%,600px)}
+ #process .projectRail .fluidPill{top:3px;height:calc(100% - 6px);border-radius:13px}
+ #process .projectRail button{padding:6px 0;border-radius:13px}
+ #process .projectRail button b{display:none}
+ #process{row-gap:1.35svh}
+}
+@media(max-height:600px) and (min-aspect-ratio:1.1){
+ #process .projectRail{--icon:7.25svh;width:min(100%,445px)}
+ #process .projectRail button{padding:4px 0}
+}

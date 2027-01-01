@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore AI filmmaking, video editing, motion design, brand identity, packaging and campaign work by Lakshay Lambha, a creative director in India working worldwide.">
+<meta name="theme-color" content="#07080a">
+<meta property="og:type" content="website"><meta property="og:title" content="Lakshay Lambha | Creative Direction, Design & Motion">
+<meta property="og:description" content="Step into my studio for selected films, brand identities, packaging and campaigns.">
+<meta property="og:image" content="assets/social.jpg"><meta property="og:image:alt" content="Lakshay Lambha's interactive particle portrait">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Lakshay Lambha","jobTitle":"Creative Director","sameAs":["https://www.instagram.com/lakxshy/","https://www.linkedin.com/in/lakshaylambha/"]}</script>
+<title>Lakshay Lambha | Creative Direction, Design & Motion</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="desktop.css"><link rel="stylesheet" href="edition.css"><link rel="stylesheet" href="console.css"><link rel="stylesheet" href="videos.css"><link rel="stylesheet" href="v10.css"><link rel="stylesheet" href="studio-ai.css"><link rel="stylesheet" href="files.css"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2308090b'/%3E%3Cpath d='M18 14h10l-9 29h7l9-29h10l-9 29h14l-3 8H7Z' fill='white'/%3E%3Cpath d='M53 9v14m-7-7h14m-12-5 10 10m-10 0 10-10' stroke='white' stroke-width='2'/%3E%3C/svg%3E"></head><body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v20m-8-9 8 9 8-9"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+</defs></svg>
+<div id="world"><canvas id="stage" aria-label="Interactive particle portrait and studio"></canvas><div id="shade"></div></div>
+<header>
+<button class="logo" data-go="0" aria-label="Lakshay Lambha home"><svg viewBox="0 0 68 44"><path fill="currentColor" stroke="none" d="M12 3h10l-9 28h16l-3 9H0zm20 0h10l-9 28h18l-3 9H20z"/><path stroke-width="2" d="M56 1v18m-9-9h18m-15-6 12 12m0-12L50 16"/></svg></button>
+<nav class="glass" aria-label="Chapters"><div id="active"></div><button data-go="0">Home</button><button data-go="1">About</button><button data-go="2">Studio</button><button data-go="3">Desktop</button><button data-go="4">Work</button><button data-go="5">Process</button><button data-go="6">Skills</button><button data-go="7">Reviews</button></nav>
+<div class="row"><button id="chapters" class="glass round" aria-label="Chapters" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><button class="glass round" id="theme" aria-label="Switch to daylight" title="Switch lighting"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4M4 4l3 3m10 10 3 3M4 20l3-3M17 7l3-3"/></svg></button><button class="glass" data-go="8">Let's talk <svg><use href="#ne"/></svg></button></div>
+</header>
+<main>
+<section class="hero">
+<div class="label"><i></i> Available for work</div>
+<h1>Lakshay<br><em>Lambha</em></h1>
+<p>Creative director, designer &amp; AI filmmaker.<br>Based in India, working worldwide.</p>
+<button data-go="2" class="glass cta">Explore my studio <svg><use href="#down"/></svg></button>
+</section>
+<section>
+<div class="label">About me</div><h2>Behind the<br><em>frame.</em></h2>
+<p>I’m Lakshay, a multidisciplinary creative in Gurugram. I write the hook, direct the shoot and edit the final cut. I also design what you see after you click, from the product page to the box at your door.</p>
+<div class="stats"><div>500+<small>Videos edited</small></div><div>2,000+<small>Creatives designed</small></div></div>
+<button class="glass" data-go="2">Step into the studio <svg><use href="#down"/></svg></button>
+</section>
+<section id="studio"><div class="label">The studio</div><h2>After <em>hours.</em></h2><p>Scroll into the laptop or choose a collection.</p><button id="liteDesk" class="glass" data-go="3">Open desktop</button></section>
+<section id="pass"></section>
+<section id="showcase" aria-label="Selected work"></section>
+<section id="process" class="story">
+ <div class="steps">
+ <div class="label">Behind the work</div>
+ <div id="brandCopy"></div>
+ <div id="stepList" role="group" aria-label="Explore the project"></div>
+ <div class="brandNav"><button aria-label="Previous brand" id="brandPrev"></button><button aria-label="Pause slideshow" id="brandPause"></button><button aria-label="Next brand" id="brandNext"></button><button type="button" id="brandOpen" class="glass"></button></div>
+ </div>
+ <div id="stepView"></div>
+</section>
+<section id="skills" class="story" aria-label="Skills and services">
+<div class="skillList">
+<h2>Skills <em>&amp; services.</em></h2>
+<div id="skillTabs" class="glass" role="group" aria-label="Creative console modes"></div>
+<div id="skillDetail" aria-live="polite" aria-atomic="true"></div>
+</div>
+<div id="consoleFace" role="group" aria-label="Creative console"></div>
+</section>
+<section id="reviews" aria-label="Client reviews" aria-roledescription="carousel">
+ <div class="ringMap" aria-hidden="true"><i></i><i></i><i></i></div>
+ <div class="orbTitle"><h2>Client <em>notes.</em></h2><small>Sample reviews &amp; ratings</small></div>
+ <div id="constellation"></div>
+ <div class="orbitControls">
+  <button id="previousNote" class="glass round" aria-label="Previous review"></button>
+  <button id="pauseNotes" class="glass round" aria-label="Pause reviews"></button>
+  <button id="nextNote" class="glass round" aria-label="Next review"></button>
+ </div>
+ <div id="orbitStatus" role="status"></div>
+</section>
+<section class="story" id="contact"><div><div class="label"><i></i> Available worldwide</div><h2>Let’s make<br><em>something.</em></h2><p>Have a film, a launch or a brand in mind?</p>
+<a class="glass cta" id="email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=lakshyalamba9457%40gmail.com" target="_blank" rel="noopener noreferrer">lakshyalamba9457@gmail.com <svg><use href="#ne"/></svg></a>
+<div class="social"><a href="https://www.instagram.com/lakxshy/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/lakshaylambha/" target="_blank" rel="noopener">LinkedIn</a></div></div><div id="compose"></div></section>
+</main>
+<div id="hotspots"></div>
+
+<div id="track"></div>
+
+<div id="os" inert>
+<div class="strip"><button id="leave">Studio</button><b>Lakshay OS</b><span></span><button id="find">Search <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button><button data-go="5" id="method">Process</button><button id="swap" aria-label="Change wallpaper brightness"></button><button data-go="8">Contact</button></div>
+<div class="clock"><span id="date"></span><strong id="bigTime"></strong><span>Gurugram &nbsp; / &nbsp; India</span></div>
+<div id="folders"></div>
+<div id="dock"><button id="snakeLaunch" aria-haspopup="dialog" aria-label="Play Snake"><canvas width="320" height="64" aria-hidden="true"></canvas><b>Play Snake</b></button><button id="restore">Restore files</button></div><div id="guide"></div>
+</div>
+<dialog aria-label="Lakshay's project files">
+<div class="windowbar">
+<div class="traffic"><button id="close" title="Close" aria-label="Close"></button><button id="min" title="Minimise" aria-label="Minimise"></button><button id="max" title="Maximise" aria-label="Maximise"></button></div>
+<button id="back" aria-label="Back"></button><button id="forward" aria-label="Forward"></button>
+<div id="path"></div>
+<input type="search" id="search" aria-label="Search all projects" placeholder="Search projects">
+</div>
+<div class="frame"><aside id="side"></aside><div id="content"></div></div>
+</dialog>
+<dialog id="zoom" aria-label="Artwork viewer"><button aria-label="Close artwork" class="glass round"></button><button aria-label="Previous artwork"></button><img alt="Project artwork"><button aria-label="Next artwork"></button><span></span></dialog>
+<dialog id="snakeGame" aria-label="Snake"><div class="gameTop"><strong>Snake</strong><output>00</output><button aria-label="Close Snake" id="quitSnake">×</button></div><canvas width="576" height="432" aria-label="Snake board"></canvas><div class="gameFoot"><p>Arrow keys, WASD or swipe<br>Collect the blue dots.</p><button id="toggleSnake">Start</button></div></dialog>
+<script src="gsap.min.js"></script><script src="ScrollTrigger.min.js"></script><script src="three.min.js"></script><script src="points.js"></script><script src="textures.js"></script><script src="work.js"></script><script src="guide.js"></script><script src="waves.js"></script><script src="videos.js"></script><script src="folders.js"></script><script src="desktop.js"></script><script src="room.js"></script><script src="liquid.js"></script><script src="marks.js"></script><script src="lab.js"></script><script src="skills.js"></script><script src="shelf.js"></script><script src="showcase.js"></script><script src="contact.js"></script><script src="cases.js"></script><script src="experience.js"></script><script src="quick.js"></script><script src="stories.js"></script><script src="orbit.js"></script><script src="app.js"></script><script src="glass.js"></script><script src="mini.js"></script><script src="companion.js"></script><script src="arcade.js"></script>
+</body></html>

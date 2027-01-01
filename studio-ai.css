@@ -1,0 +1,68 @@
+/* Keep the pad bank, dial and lab in one physical footprint. */
+#skills #skillTabs button{white-space:nowrap;font-size:clamp(12px,1.04vw,20px);min-width:0;padding:0 2px}
+#consoleFace .unit{transition:opacity .36s,transform .52s cubic-bezier(.22,.74,.2,1),filter .4s}
+#consoleFace.aiMode{width:min(100%,75svh)}
+.aiMode .unit{gap:3.2cqw;padding-block:4cqw;background:radial-gradient(ellipse at var(--light,31%) -30%,#8fc4ff45,transparent 60%),linear-gradient(150deg,#353c48,#1e222a 68%,#191b1e)}
+.etch canvas{display:none}
+.aiMode .etch canvas{display:block;width:32%;height:5cqw;margin-left:auto}
+.aiMode .etch i{display:none}
+.aiMode .padBank{display:grid;grid-template-columns:repeat(4,1fr);gap:2cqw}
+#skills .aiMode .padKey{gap:1.3cqw}
+.aiMode .padKey span{height:10cqw}
+.aiMode .padKey small{font-size:2.32cqw}
+.aiMode .padKey span svg,.aiMode .padKey span img{width:6cqw;height:6cqw;object-fit:contain;stroke:none;fill:currentColor}
+.aiMode .padKey span img{border-radius:1.4cqw;filter:grayscale(1)}
+.aiMode .padKey[aria-pressed=true] img{filter:none}
+.aiMode .padKey[data-tool="3"] img{filter:grayscale(1) brightness(2)}
+.aiMode .padKey[data-tool="3"][aria-pressed=true] img{filter:brightness(.65)}
+.aiMode .lowerDeck{padding-top:2.7cqw;grid-template-columns: .89fr 1fr}
+#skills .launchLab{margin-top:2.6svh;gap:10px;font-size:clamp(14px,1.1vw,20px);height:clamp(40px,6svh,58px)}
+#aiLab{position:absolute;inset:0;isolation:isolate;transition:opacity .4s,transform .55s cubic-bezier(.23,.85,.23,1);opacity:0;transform:scale(.76);pointer-events:none}
+#aiLab canvas{position:absolute;width:100%;height:100%;inset:0;pointer-events:none}
+#consoleFace.inLab .unit{transform:scale(.86) rotateX(20deg);opacity:0;filter:blur(6px);pointer-events:none}
+.inLab #aiLab{opacity:1;transform:none;pointer-events:auto}
+#skills .aiNode{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;gap:1.55cqw;align-items:center;color:var(--ink);min-width:20cqw}
+.aiNode b{font-size:clamp(11px,2.75cqw,19px);letter-spacing:-.025em;font-weight:500;white-space:nowrap;border-radius:30px;padding:3px 6px;background:rgba(var(--bg),.85)}
+.aiNode span{display:grid;place-items:center;width:max(42px,12cqw);aspect-ratio:1;border-radius:36%;background:linear-gradient(155deg,#525966,#1d2229 66%);box-shadow:inset 1px 1px 1px #fffa,inset -1px -1px 2px #fff4,0 8px 16px #0003;color:#f0f6ff;transition:transform .32s,box-shadow .32s}
+.aiNode svg{width:51%;height:51%}
+.aiNode:hover span{transform:translateY(-4px)}
+.aiNode[aria-pressed=true] span{color:#101826;background:linear-gradient(145deg,#fff,#a7cffe);box-shadow:inset 1px 1px 2px white,0 0 0 1px #91bfff,0 0 6cqw #8ebfff70}
+#skills .aiNode:focus-visible{outline-offset:6px;border-radius:10px}
+#fast .numbers{grid-template-columns:repeat(2,1fr)}
+@media(max-width:800px),(max-aspect-ratio:1/1){
+ #skills #skillTabs.glass{width:min(100%,61svh)}
+ #skills #skillTabs button{font-size:clamp(10px,2.78vw,15px);padding:0}
+ #skills:has(.aiMode){gap:1.7svh}
+ #consoleFace.aiMode{width:min(100%,41svh)}
+ #skills .launchLab{height:38px;margin:1.45svh auto 0}
+ .aiMode .padKey small{font-size:2.85cqw}
+ #skills:has(.aiMode) #skillDetail{min-height:26svh}
+}
+@media(max-width:480px) and (max-height:714px){
+ #skills:has(.aiMode){gap:1.2svh}
+ #skills:has(.aiMode) #skillDetail p{font-size:13px}
+ #skills:has(.aiMode) .tagline8{margin-top:1svh;padding-top:.6svh;font-size:11px}
+ #skills .launchLab{margin-top:1svh;height:34px}
+}
+@media(max-height:600px) and (min-aspect-ratio:1.1){
+ #skills #skillTabs button{font-size:clamp(9px,1.38vw,13px)}
+ #consoleFace.aiMode{width:min(100%,72svh)}
+ #skills .launchLab{height:34px;margin:2svh 0 0}
+}
+@media(prefers-reduced-motion:reduce){
+ #consoleFace .unit,#aiLab,.aiNode span{transition:none}
+}
+#skills .aiNode[aria-pressed=true] b{font-weight:600}
+#skills .aiNode span{animation:nodeDrift 4.5s ease-in-out infinite alternate}
+#skills .aiNode:nth-child(odd) span{animation-delay:-2s}
+@keyframes nodeDrift{from{translate:0 -2px}to{translate:0 3px}}
+@media(max-width:480px) and (max-height:714px){
+ .aiMode .padKey small{font-size:clamp(9px,3cqw,11px)}
+ .aiMode .padKey span{height:11cqw}
+ .aiMode .readout8 small{font-size:2.65cqw}
+ .aiMode .padBank{gap:2.8cqw 1.7cqw}
+ #skills .aiNode b{font-size:10px}
+}
+@media(max-height:600px) and (min-aspect-ratio:1.1){.aiMode .padKey small{font-size:clamp(9px,2.7cqw,12px)}}
+@media(prefers-reduced-motion:reduce){#skills .aiNode span{animation:none}}
+
